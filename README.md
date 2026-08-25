@@ -1,16 +1,23 @@
-## Hi there 👋
+# João Paulo Gonçalves
 
-<!--
-**joao-atlaas/joao-atlaas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construo sistemas de IA que rodam em empresas reais. E compartilho o código e o método.
 
-Here are some ideas to get you started:
+Sócio técnico da [Atlaas](https://atlaas.com.br), parceira **Gold Bitrix24**, atendendo
+contas como Metalife, SmartFit e setor público. Nômade digital, construindo todos os dias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que construo e mantenho em produção
+
+- CRM B2B com agentes de WhatsApp e prospecção integrada
+- Plataforma de IA jurídica: triagem e qualificação de leads via WhatsApp
+- Agentes de atendimento para clínicas, com agendamento sem conflito de horário
+- BI com IA e automação comercial no ecossistema Bitrix24
+
+## Stack do dia a dia
+
+Next.js · TypeScript · Clerk · Neon/Supabase · Drizzle · Evolution API · n8n · Claude/GPT · Vercel
+
+## Em breve
+
+Mentoria de implementação (5 vagas fundadoras) e acesso aos sistemas com o código real.
+
+**→ [joao.atlaas.com.br](https://joao.atlaas.com.br)** — aplicar para a mentoria ou entrar na lista de espera
